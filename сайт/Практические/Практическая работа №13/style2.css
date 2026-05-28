@@ -1,0 +1,39 @@
+h1,h2{
+    text-align: center;
+}
+p{
+    font-size: 20px;
+}
+.one{
+    border: 2px solid black;
+    background-color: red;
+    width: 150px;
+    height: 100px;
+    position:absolute;
+}
+.two{
+    border: 2px solid black;
+    background-color:blue;
+    width: 150px;
+    height: 250px;
+    position:absolute;
+    bottom: -30px; 
+}
+.three{
+    border: 2px solid black;
+        background-color:green;
+        width: 150px;
+        height: 200px;
+        position:absolute;
+        top: 250px;
+        left: 200px;
+    }
+    .four{
+        border: 2px solid black;
+            background-color:yellow;
+            width: 200px;
+            height: 100px;
+            position:absolute;
+            left: 200px;
+            top:550px;
+        }

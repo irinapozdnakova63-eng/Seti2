@@ -1,0 +1,10 @@
+.text::first-letter{
+    font-size: 30px;
+    color: blue;
+}
+h1,h2{
+    text-align: center;
+}
+li::before{
+    content:"✔";
+}

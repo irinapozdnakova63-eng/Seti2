@@ -1,0 +1,36 @@
+h1{
+    font-family: Sans-serif;
+    text-align:center;
+    color: blue;
+    border: dotted;
+    border-color: red;
+    padding: 50px;
+    margin: 30px;
+}
+h2{
+    font-family:Tahoma;
+    color:orangered;
+    font-size: 15pt;
+    line-height:20pt;
+    text-indent:20pt;
+    border: double;
+    border-color: red green;
+    border-width:5px;
+    padding: 20px;
+    margin: 25px;
+    background-color:blanchedalmond;
+}
+h3{
+    font-family:Tahoma;
+    color:goldenrod;
+    font-size: 15pt;
+    line-height:20pt;
+    text-indent:20pt;
+    text-align:justify;
+    border:ridge;
+    border-color: brown;
+    border-width:25px;
+    padding: 20px;
+    margin: 25px;
+background-image: url(https://papik.pro/uploads/posts/2021-11/1636593421_31-papik-pro-p-html-risunok-fona-32.jpg);
+}
